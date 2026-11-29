@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> The busy man is never wise and the wise man is never busy.  
-> — Lin Yutang
-*(Updated: 2026-11-28)*
+> It is not enough to win a war; it is more important to organize the peace.  
+> — Aristotle
+*(Updated: 2026-11-29)*
