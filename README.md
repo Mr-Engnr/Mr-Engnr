@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> You know you are on the road to success if you would do your job and not be paid for it.  
-> — Oprah Winfrey
-*(Updated: 2026-11-30)*
+> If life were predictable it would cease to be life, and be without flavor.  
+> — Eleanor Roosevelt
+*(Updated: 2026-12-01)*
