@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> If life were predictable it would cease to be life, and be without flavor.  
-> — Eleanor Roosevelt
-*(Updated: 2026-12-01)*
+> Do not save what is left after spending, but spend what is left after saving.  
+> — Warren Buffett
+*(Updated: 2026-12-02)*
