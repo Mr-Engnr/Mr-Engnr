@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> Do not save what is left after spending, but spend what is left after saving.  
-> — Warren Buffett
-*(Updated: 2026-12-02)*
+> The most wasted day of all is that on which we have not laughed.  
+> — Nicolas Chamfort
+*(Updated: 2026-12-04)*
