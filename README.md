@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> The most wasted day of all is that on which we have not laughed.  
-> — Nicolas Chamfort
-*(Updated: 2026-12-04)*
+> Embrace the life you have and stop wishing that you could be someone else.  
+> — Joyce Meyer
+*(Updated: 2026-12-05)*
