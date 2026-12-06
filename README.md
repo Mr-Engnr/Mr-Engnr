@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> Embrace the life you have and stop wishing that you could be someone else.  
-> — Joyce Meyer
-*(Updated: 2026-12-05)*
+> A person who does not read is no better than one cannot read.  
+> — Earl Nightingale
+*(Updated: 2026-12-06)*
