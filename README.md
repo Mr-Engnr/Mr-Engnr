@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> Build things that matter.  
-> — Unknown
-*(Updated: 2026-12-07)*
+> The truth is not for all men, but for those who seek it.  
+> — Ayn Rand
+*(Updated: 2026-12-08)*
