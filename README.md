@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> The truth is not for all men, but for those who seek it.  
-> — Ayn Rand
-*(Updated: 2026-12-08)*
+> Just get out and do it. You will be very, very glad that you did.  
+> — Christopher McCandless
+*(Updated: 2026-12-09)*
