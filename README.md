@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> Just get out and do it. You will be very, very glad that you did.  
-> — Christopher McCandless
-*(Updated: 2026-12-09)*
+> The enemy is a very good teacher.  
+> — Dalai Lama
+*(Updated: 2026-12-10)*
