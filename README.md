@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> Life is to be fortified by many friendships. To love, and to be loved, is the greatest happiness of existence.  
-> — Sydney Smith
-*(Updated: 2026-12-12)*
+> There are only encounters in history. There are no accidents.  
+> — Pablo Picasso
+*(Updated: 2026-12-13)*
