@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> There are only encounters in history. There are no accidents.  
-> — Pablo Picasso
-*(Updated: 2026-12-13)*
+> Real loss is only possible when you love something more than you love yourself.  
+> — Robin Williams
+*(Updated: 2026-12-14)*
