@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> Real loss is only possible when you love something more than you love yourself.  
-> — Robin Williams
-*(Updated: 2026-12-14)*
+> There are no mistakes in life, only lessons.  
+> — Robin Sharma
+*(Updated: 2026-12-15)*
