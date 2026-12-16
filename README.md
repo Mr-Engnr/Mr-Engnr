@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> There are no mistakes in life, only lessons.  
-> — Robin Sharma
-*(Updated: 2026-12-15)*
+> What's obvious to you isn't obvious to most people. Operate from this perspective and you'll help more people.  
+> — Jack Butcher
+*(Updated: 2026-12-16)*
