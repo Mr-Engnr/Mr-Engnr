@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> What's obvious to you isn't obvious to most people. Operate from this perspective and you'll help more people.  
-> — Jack Butcher
-*(Updated: 2026-12-16)*
+> There exists only the present instant; a Now which always and without end is itself new.  
+> — Meister Eckhart
+*(Updated: 2026-12-17)*
