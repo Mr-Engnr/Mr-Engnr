@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> There exists only the present instant; a Now which always and without end is itself new.  
-> — Meister Eckhart
-*(Updated: 2026-12-17)*
+> A vital part of the happiness formula is self-discipline. Whoever conquers himself knows deep happiness that fills the heart with joy.  
+> — Norman Vincent Peale
+*(Updated: 2026-12-18)*
