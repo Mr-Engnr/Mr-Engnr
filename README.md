@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> A vital part of the happiness formula is self-discipline. Whoever conquers himself knows deep happiness that fills the heart with joy.  
-> — Norman Vincent Peale
-*(Updated: 2026-12-18)*
+> Happiness can be found, even in the darkest of times, if one only remembers to turn on the light.  
+> — Albus Dumbledore
+*(Updated: 2026-12-19)*
