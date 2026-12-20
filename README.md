@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> Happiness can be found, even in the darkest of times, if one only remembers to turn on the light.  
-> — Albus Dumbledore
-*(Updated: 2026-12-19)*
+> The people who are crazy enough to think they can change the world are the ones who do.  
+> — Steve Jobs
+*(Updated: 2026-12-20)*
