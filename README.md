@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> The people who are crazy enough to think they can change the world are the ones who do.  
-> — Steve Jobs
-*(Updated: 2026-12-20)*
+> If you want others to be happy, practice compassion. If you want to be happy, practice compassion.  
+> — Dalai Lama
+*(Updated: 2026-12-21)*
