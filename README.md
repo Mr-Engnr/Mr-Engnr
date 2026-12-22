@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> If you want others to be happy, practice compassion. If you want to be happy, practice compassion.  
-> — Dalai Lama
-*(Updated: 2026-12-21)*
+> Everything you've ever wanted is on the other side of fear.  
+> — Brian Tracy
+*(Updated: 2026-12-22)*
