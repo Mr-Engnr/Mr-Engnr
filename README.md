@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> Everything you've ever wanted is on the other side of fear.  
-> — Brian Tracy
-*(Updated: 2026-12-22)*
+> Character is destiny.  
+> — Heraclitus
+*(Updated: 2026-12-23)*
