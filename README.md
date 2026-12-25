@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> Courage is not having the strength to go on; it is going on when you don't have the strength.  
-> — Theodore Roosevelt
-*(Updated: 2026-12-24)*
+> Extraordinary results happen only when you give the best you have to become the best you can be at your most important work.  
+> — Gary Keller
+*(Updated: 2026-12-25)*
