@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> Extraordinary results happen only when you give the best you have to become the best you can be at your most important work.  
-> — Gary Keller
-*(Updated: 2026-12-25)*
+> The ladder of success is best climbed by stepping on the rungs of opportunity.  
+> — Ayn Rand
+*(Updated: 2026-12-26)*
