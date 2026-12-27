@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> The ladder of success is best climbed by stepping on the rungs of opportunity.  
+> You can avoid reality, but you cannot avoid the consequences of avoiding reality.  
 > — Ayn Rand
-*(Updated: 2026-12-26)*
+*(Updated: 2026-12-27)*
