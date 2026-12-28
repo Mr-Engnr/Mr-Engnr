@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> You can avoid reality, but you cannot avoid the consequences of avoiding reality.  
-> — Ayn Rand
-*(Updated: 2026-12-27)*
+> Spend eighty percent of your time focusing on the opportunities of tomorrow rather than the problems of yesterday.  
+> — Brian Tracy
+*(Updated: 2026-12-28)*
