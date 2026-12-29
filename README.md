@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> Spend eighty percent of your time focusing on the opportunities of tomorrow rather than the problems of yesterday.  
-> — Brian Tracy
-*(Updated: 2026-12-28)*
+> Man must use what he has, not hope for what is not.  
+> — G.I. Gurdjieff
+*(Updated: 2026-12-29)*
