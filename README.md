@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> Man must use what he has, not hope for what is not.  
-> — G.I. Gurdjieff
-*(Updated: 2026-12-29)*
+> Make no small plans for they have no power to stir the soul.  
+> — Niccolo Machiavelli
+*(Updated: 2026-12-30)*
