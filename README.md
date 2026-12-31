@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> Make no small plans for they have no power to stir the soul.  
-> — Niccolo Machiavelli
-*(Updated: 2026-12-30)*
+> If you do not get the chills when you set your goal you're not setting big enough goals.  
+> — Bob Proctor
+*(Updated: 2026-12-31)*
