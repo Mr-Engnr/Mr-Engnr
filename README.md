@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> If you do not get the chills when you set your goal you're not setting big enough goals.  
-> — Bob Proctor
-*(Updated: 2026-12-31)*
+> Great things are not done by impulse, but by a series of small things brought together.  
+> — Vincent van Gogh
+*(Updated: 2027-01-01)*
