@@ -35,6 +35,6 @@ I enjoy building **end-to-end, real-world projects** that combine hardware, data
 
 ## Quote of the Day 🚀
 
-> Great things are not done by impulse, but by a series of small things brought together.  
-> — Vincent van Gogh
-*(Updated: 2027-01-01)*
+> Be the silent watcher of your thoughts and behavior. You are beneath the thinker.  
+> — Eckhart Tolle
+*(Updated: 2027-01-02)*
